@@ -157,7 +157,7 @@ py main.py
 
 ## 👨‍💻 Autor
 
-**Bernardo Zacharias**
+**Bernardo Soares Zacharias**
 
 * Desenvolvedor em formação
 * Foco em tecnologia, automação e logística
